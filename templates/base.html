@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}SAM的博客{% endblock title %}</title>
+    <style type="text/css">
+        body{
+            background: linear-gradient(to bottom right, rgb(225, 174, 230), rgb(118, 217, 241));
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        p {
+            color: black;
+        }
+        h1, h3 {
+            color: black;
+            text-align: center;
+        }
+        .card h3 {
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+        nav{
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 12px;
+            width: 300px;
+            margin: 0 auto;
+        }
+        .flex {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            box-sizing: border-box;
+            border-radius: 15px;
+            width: 300px;
+            min-height: 200px;
+            background: rgba(255, 255, 255, 0.5);
+            padding: 10px;
+        }
+        .nav_button {
+            border: none;
+            background: transparent;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .nav_button:hover{
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+        .regular_button {
+            border-radius: 7px;
+            border: 1.5px solid black;
+            background-color: white;
+        }
+        {% block css %}
+        
+        {% endblock css %}
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="flex">
+            <button class="nav_button">首页</button>
+            <button class="nav_button">关于</button>
+            <button class="nav_button">文章</button>
+            <button class="nav_button">作者</button>
+        </div>
+    </nav>
+    {% block html %}
+    
+    {% endblock html %}
+</body>
+</html>
