@@ -39,6 +39,7 @@ nav{
     background: transparent;
     font-size: 20px;
     cursor: pointer;
+    text-decoration: none;
 }
 .nav_button:hover{
     background-color: rgba(0, 0, 0, 0.05);

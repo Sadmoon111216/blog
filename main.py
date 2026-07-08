@@ -7,6 +7,11 @@ app = Flask(__name__)
 def index():
     return render_template("index.html")
 
+#文章界面
+@app.route("/articles")
+def articles():
+    return render_template("articles.html")
+
 #管理员界面
 @app.route("/admin")
 def admin():
