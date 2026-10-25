@@ -1,2 +1,20 @@
 {% extends "base.html" %}
 {% block title %}SAM的博客 - 文章{% endblock title %}
+{% block html %}
+    <div class="card-list">
+
+        <!-- 获取文章标题、内容 -->
+        {% for id, article in all_articles.items() %}
+
+            <!-- 生成卡片 -->
+            <a href="{{ url_for('article_redirect', article_id=id) }}" target="_blank" class="card-link">
+                <div class="card">
+                    <h3>{{ article.title }}</h3>
+                    <p>{{ article.content | truncate(50) }}</p>
+                </div>
+            </a>
+
+        {% endfor %}
+
+    </div>
+{% endblock html %}

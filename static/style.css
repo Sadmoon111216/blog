@@ -1,31 +1,58 @@
+/*渐变背景*/
 body{
     background: linear-gradient(to bottom right, rgb(225, 174, 230), rgb(118, 217, 241));
     background-attachment: fixed;
     min-height: 100vh;
 }
+
 p {
     color: black;
 }
-h1, h3 {
+
+h1, h2, h3 {
     color: black;
     text-align: center;
 }
+
+
 .card h3 {
     margin-top: 0;
     margin-bottom: 5px;
 }
+
+.card-link {
+    text-decoration: none;
+}
+
 nav{
     background: rgba(255, 255, 255, 0.4);
     border-radius: 12px;
     width: 300px;
-    margin: 0 auto;
+    margin: 0 auto 30px auto;
 }
+
 .flex {
     display: flex;
     gap: 12px;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
 }
+
+.card-list {
+    display: flex;
+    gap: 30px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+
+    width: 960px;
+    max-width: 1200px;          
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-bottom: 20px              
+}
+
 .card {
     box-sizing: border-box;
     border-radius: 15px;
@@ -33,7 +60,30 @@ nav{
     min-height: 200px;
     background: rgba(255, 255, 255, 0.5);
     padding: 10px;
+
+    flex: 1 1 300px; 
+    max-width: 350px;
+    width: 100%;
+    transition: all 0.2s ease;
 }
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    
+    /* 🌟 重点：把宽度写在这里！而不是写在 .card 上 */
+    /* 300px 是卡片宽度，如果你屏幕够宽，一行刚好能放下 3 个 */
+    width: 300px;               
+    display: block; 
+}
+
+.card-link:hover .card {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    background: rgba(255, 255, 255, 0.8); /* 悬停时变亮一点 */
+}
+
+/*按钮区*/
 .nav_button {
     border: none;
     background: transparent;
